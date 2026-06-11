@@ -1,0 +1,535 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\dtos\\projectdtos\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\dtos\\projectdtos\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\dtos\\projectdtos\\addprojectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\dtos\\projectdtos\\addprojectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\dtos\\common\\taskquerydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\dtos\\common\\taskquerydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\dtos\\common\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\dtos\\common\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\dtos\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\dtos\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\dtos\\commentsdtos\\updatecommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\dtos\\commentsdtos\\updatecommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\dtos\\commentsdtos\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\dtos\\commentsdtos\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\dtos\\commentsdtos\\addcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\dtos\\commentsdtos\\addcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\dtos\\authdtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\dtos\\authdtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\dtos\\authdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\dtos\\authdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\dtos\\authdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\dtos\\authdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|solutionrelative:taskflow.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.domain\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|solutionrelative:taskflow.domain\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.domain\\entities\\taskassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|solutionrelative:taskflow.domain\\entities\\taskassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.domain\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|solutionrelative:taskflow.domain\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.domain\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|solutionrelative:taskflow.domain\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE99D4F0-589C-460E-93FA-3A7CA5826ABD}|TaskFlow.Domain\\TaskFlow.Domain.csproj|solutionrelative:taskflow.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33694D49-D247-4A43-9A9F-0DAD667A533F}|TaskFlow.Infrastructure\\TaskFlow.Infrastructure.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.infrastructure\\data\\taskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33694D49-D247-4A43-9A9F-0DAD667A533F}|TaskFlow.Infrastructure\\TaskFlow.Infrastructure.csproj|solutionrelative:taskflow.infrastructure\\data\\taskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|solutionrelative:taskflow.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.api\\taskflow.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|solutionrelative:taskflow.api\\taskflow.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|solutionrelative:taskflow.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33694D49-D247-4A43-9A9F-0DAD667A533F}|TaskFlow.Infrastructure\\TaskFlow.Infrastructure.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.infrastructure\\repositories\\implementation\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33694D49-D247-4A43-9A9F-0DAD667A533F}|TaskFlow.Infrastructure\\TaskFlow.Infrastructure.csproj|solutionrelative:taskflow.infrastructure\\repositories\\implementation\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\taskflow.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\taskflow.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|solutionrelative:taskflow.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\interfaces\\services\\itaskitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\interfaces\\services\\itaskitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\services\\taskitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\services\\taskitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.api\\controllers\\taskassignmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|solutionrelative:taskflow.api\\controllers\\taskassignmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\services\\taskassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\services\\taskassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.application\\interfaces\\services\\itaskassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73493C4F-0414-4764-A230-888117DA171B}|TaskFlow.Application\\TaskFlow.Application.csproj|solutionrelative:taskflow.application\\interfaces\\services\\itaskassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|solutionrelative:taskflow.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|c:\\users\\maruf\\source\\repos\\taskflow\\taskflow.api\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C753D5C-3AA6-F1F7-8255-441A26A66145}|TaskFlow.API\\TaskFlow.API.csproj|solutionrelative:taskflow.api\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddProjectDto.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\ProjectDTOs\\AddProjectDto.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\DTOs\\ProjectDTOs\\AddProjectDto.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\ProjectDTOs\\AddProjectDto.cs",
+              "RelativeToolTip": "TaskFlow.Application\\DTOs\\ProjectDTOs\\AddProjectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:35:55.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskQueryDto.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\Common\\TaskQueryDto.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\DTOs\\Common\\TaskQueryDto.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\Common\\TaskQueryDto.cs",
+              "RelativeToolTip": "TaskFlow.Application\\DTOs\\Common\\TaskQueryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:35:52.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\Common\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\DTOs\\Common\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\Common\\AuthResponseDto.cs",
+              "RelativeToolTip": "TaskFlow.Application\\DTOs\\Common\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:35:50.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\Common\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\DTOs\\Common\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\Common\\ApiResponse.cs",
+              "RelativeToolTip": "TaskFlow.Application\\DTOs\\Common\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:35:49.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateCommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\CommentsDTOs\\UpdateCommentDto.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\DTOs\\CommentsDTOs\\UpdateCommentDto.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\CommentsDTOs\\UpdateCommentDto.cs",
+              "RelativeToolTip": "TaskFlow.Application\\DTOs\\CommentsDTOs\\UpdateCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:35:47.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\CommentsDTOs\\CommentDto.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\DTOs\\CommentsDTOs\\CommentDto.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\CommentsDTOs\\CommentDto.cs",
+              "RelativeToolTip": "TaskFlow.Application\\DTOs\\CommentsDTOs\\CommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:35:46.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProjectDto.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\ProjectDTOs\\ProjectDto.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\DTOs\\ProjectDTOs\\ProjectDto.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\ProjectDTOs\\ProjectDto.cs",
+              "RelativeToolTip": "TaskFlow.Application\\DTOs\\ProjectDTOs\\ProjectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:40:57.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddCommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\CommentsDTOs\\AddCommentDto.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\DTOs\\CommentsDTOs\\AddCommentDto.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\CommentsDTOs\\AddCommentDto.cs",
+              "RelativeToolTip": "TaskFlow.Application\\DTOs\\CommentsDTOs\\AddCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:35:45.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\AuthDTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\DTOs\\AuthDTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\AuthDTOs\\UserDto.cs",
+              "RelativeToolTip": "TaskFlow.Application\\DTOs\\AuthDTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:35:41.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\AuthDTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\DTOs\\AuthDTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\AuthDTOs\\RegisterDto.cs",
+              "RelativeToolTip": "TaskFlow.Application\\DTOs\\AuthDTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:35:40.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\AuthDTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\DTOs\\AuthDTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\DTOs\\AuthDTOs\\LoginDto.cs",
+              "RelativeToolTip": "TaskFlow.Application\\DTOs\\AuthDTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:35:39.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TaskDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Infrastructure\\Data\\TaskDbContext.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Infrastructure\\Data\\TaskDbContext.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Infrastructure\\Data\\TaskDbContext.cs",
+              "RelativeToolTip": "TaskFlow.Infrastructure\\Data\\TaskDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:33:08.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "TaskFlow.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:31:38.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TaskAssignment.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\TaskAssignment.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Domain\\Entities\\TaskAssignment.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\TaskAssignment.cs",
+              "RelativeToolTip": "TaskFlow.Domain\\Entities\\TaskAssignment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:31:35.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\Project.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Domain\\Entities\\Project.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\Project.cs",
+              "RelativeToolTip": "TaskFlow.Domain\\Entities\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:31:33.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\Comment.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Domain\\Entities\\Comment.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\Comment.cs",
+              "RelativeToolTip": "TaskFlow.Domain\\Entities\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:31:31.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Domain\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "TaskFlow.Domain\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:31:27.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Domain\\Entities\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Domain\\Entities\\TaskItem.cs",
+              "RelativeToolTip": "TaskFlow.Domain\\Entities\\TaskItem.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwBIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T20:30:52.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProjectRepository.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Infrastructure\\Repositories\\Implementation\\ProjectRepository.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Infrastructure\\Repositories\\Implementation\\ProjectRepository.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Infrastructure\\Repositories\\Implementation\\ProjectRepository.cs",
+              "RelativeToolTip": "TaskFlow.Infrastructure\\Repositories\\Implementation\\ProjectRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wBoAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T17:10:06.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TaskFlow.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\TaskFlow.Application.csproj",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\TaskFlow.Application.csproj",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\TaskFlow.Application.csproj",
+              "RelativeToolTip": "TaskFlow.Application\\TaskFlow.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-09T16:33:44.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TaskFlow.API.csproj",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\TaskFlow.API.csproj",
+              "RelativeDocumentMoniker": "TaskFlow.API\\TaskFlow.API.csproj",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\TaskFlow.API.csproj",
+              "RelativeToolTip": "TaskFlow.API\\TaskFlow.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-09T16:32:43.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Program.cs",
+              "RelativeDocumentMoniker": "TaskFlow.API\\Program.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Program.cs",
+              "RelativeToolTip": "TaskFlow.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:31:02.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "TaskFlow.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "TaskFlow.API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:29:55.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ITaskItemService.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\Interfaces\\Services\\ITaskItemService.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\Interfaces\\Services\\ITaskItemService.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\Interfaces\\Services\\ITaskItemService.cs",
+              "RelativeToolTip": "TaskFlow.Application\\Interfaces\\Services\\ITaskItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:27:28.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TaskItemService.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\Services\\TaskItemService.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\Services\\TaskItemService.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\Services\\TaskItemService.cs",
+              "RelativeToolTip": "TaskFlow.Application\\Services\\TaskItemService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:27:07.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TaskAssignmentService.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\Services\\TaskAssignmentService.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\Services\\TaskAssignmentService.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\Services\\TaskAssignmentService.cs",
+              "RelativeToolTip": "TaskFlow.Application\\Services\\TaskAssignmentService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:25:05.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ITaskAssignmentService.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\Interfaces\\Services\\ITaskAssignmentService.cs",
+              "RelativeDocumentMoniker": "TaskFlow.Application\\Interfaces\\Services\\ITaskAssignmentService.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.Application\\Interfaces\\Services\\ITaskAssignmentService.cs",
+              "RelativeToolTip": "TaskFlow.Application\\Interfaces\\Services\\ITaskAssignmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:24:53.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CommentsController.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Controllers\\CommentsController.cs",
+              "RelativeDocumentMoniker": "TaskFlow.API\\Controllers\\CommentsController.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Controllers\\CommentsController.cs",
+              "RelativeToolTip": "TaskFlow.API\\Controllers\\CommentsController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:22:37.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskFlow.API\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "TaskFlow.API\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:20:09.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TaskAssignmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Controllers\\TaskAssignmentsController.cs",
+              "RelativeDocumentMoniker": "TaskFlow.API\\Controllers\\TaskAssignmentsController.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Controllers\\TaskAssignmentsController.cs",
+              "RelativeToolTip": "TaskFlow.API\\Controllers\\TaskAssignmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:20:09.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "TaskFlow.API\\Controllers\\ProjectsController.cs",
+              "ToolTip": "C:\\Users\\maruf\\source\\repos\\TaskFlow\\TaskFlow.API\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "TaskFlow.API\\Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:20:08.059Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TaskFlow.API/TaskFlow.API.csproj" />
+  <Project Path="TaskFlow.Application/TaskFlow.Application.csproj" Id="73493c4f-0414-4764-a230-888117da171b" />
+  <Project Path="TaskFlow.Domain/TaskFlow.Domain.csproj" Id="ee99d4f0-589c-460e-93fa-3a7ca5826abd" />
+  <Project Path="TaskFlow.Infrastructure/TaskFlow.Infrastructure.csproj" Id="33694d49-d247-4a43-9a9f-0dad667a533f" />
+</Solution>
